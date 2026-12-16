@@ -2,7 +2,7 @@
 title: "Why Forcing Techniques Makes Your Jiu-Jitsu Worse"
 date: "2026-10-09"
 excerpt: "If your techniques keep failing, the problem probably isn't your strength — it's that you're pushing when you should be reading."
-featuredImage: "/images/blog/why-forcing-techniques-makes-your-jiu-jitsu-worse.png"
+featuredImage: "/images/blog/why-forcing-techniques-makes-your-jiu-jitsu-worse.webp"
 tags: []
 draft: false
 ---

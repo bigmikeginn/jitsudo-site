@@ -2,7 +2,7 @@
 title: "Embusen: Why the Path You Take Is as Important as the Technique You Use"
 date: "2026-09-17"
 excerpt: "Most students focus on getting the technique right. But where you move — and why — changes everything about whether that technique actually works."
-featuredImage: "/images/blog/embusen-why-the-path-you-take-is-as-important-as-the-technique-you-use.png"
+featuredImage: "/images/blog/embusen-why-the-path-you-take-is-as-important-as-the-technique-you-use.webp"
 tags: []
 draft: false
 ---

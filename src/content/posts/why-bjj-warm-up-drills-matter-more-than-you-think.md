@@ -2,7 +2,7 @@
 title: "Why BJJ Warm-Up Drills Matter More Than You Think"
 date: "2026-11-02"
 excerpt: "Shrimping, bridging, rolling — the first ten minutes of BJJ class look simple, but they're quietly teaching you the movements that save you on the mats."
-featuredImage: "/images/blog/why-bjj-warm-up-drills-matter-more-than-you-think.png"
+featuredImage: "/images/blog/why-bjj-warm-up-drills-matter-more-than-you-think.webp"
 tags: []
 draft: false
 ---

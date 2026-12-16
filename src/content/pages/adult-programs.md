@@ -1,7 +1,7 @@
 ---
 title: "Adult Programs"
 description: "Adult karate and BJJ in Newmarket for busy professionals. Real-world skills, no fluff. Flexible schedule — Mon-Fri evenings, Sat mornings."
-ogImage: "/images/cameron-niseishi-fcIEm1xh5DdhCaIN.jpg"
+ogImage: "/images/cameron-niseishi-fcIEm1xh5DdhCaIN.webp"
 ---
 ADULTS · NEWMARKET
 
@@ -18,7 +18,7 @@ STAND-UP GAME
 
 ## KARATE: STRUCTURAL POWER
 
-![Karate kata](/images/cameron-niseishi-fcIEm1xh5DdhCaIN.jpg)
+![Karate kata](/images/cameron-niseishi-fcIEm1xh5DdhCaIN.webp)
 
 We utilize the foundations of Okinawan Karate to master distance, timing, and structural integrity. You will learn to develop power that comes from mechanical advantage, not size or strength.
 
@@ -28,7 +28,7 @@ GROUND GAME
 
 ## BJJ: THE GROUND TRUTH
 
-![BJJ throw](/images/cameron-throwing-sensei-c24NNNY01tl3OwG8.jpg)
+![BJJ throw](/images/cameron-throwing-sensei-c24NNNY01tl3OwG8.webp)
 
 Brazilian Jiu-Jitsu at Jitsu-Do emphasizes technical efficiency over athletic talent. You do not need strength to succeed — you need leverage, timing, and positional awareness.
 

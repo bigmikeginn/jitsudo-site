@@ -2,7 +2,7 @@
 title: "Tokushu: Why the Most Important Technique Is the One That's Yours"
 date: "2026-09-15"
 excerpt: "Every karateka eventually finds one technique that just works — here's why developing yours matters more than mastering everything equally."
-featuredImage: "/images/blog/tokushu-why-the-most-important-technique-is-the-one-thats-yours.png"
+featuredImage: "/images/blog/tokushu-why-the-most-important-technique-is-the-one-thats-yours.webp"
 tags: []
 draft: false
 ---

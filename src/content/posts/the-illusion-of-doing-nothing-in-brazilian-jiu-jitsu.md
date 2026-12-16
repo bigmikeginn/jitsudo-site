@@ -2,7 +2,7 @@
 title: "The Illusion of Doing Nothing in Brazilian Jiu-Jitsu"
 date: "2026-10-07"
 excerpt: "When a skilled grappler looks completely still, they're anything but — here's what's actually happening beneath the surface."
-featuredImage: "/images/blog/the-illusion-of-doing-nothing-in-brazilian-jiu-jitsu.png"
+featuredImage: "/images/blog/the-illusion-of-doing-nothing-in-brazilian-jiu-jitsu.webp"
 tags: []
 draft: false
 ---

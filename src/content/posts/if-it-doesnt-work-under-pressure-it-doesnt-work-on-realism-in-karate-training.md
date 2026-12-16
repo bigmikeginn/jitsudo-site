@@ -2,7 +2,7 @@
 title: "If It Doesn't Work Under Pressure, It Doesn't Work: On Realism in Karate Training"
 date: "2026-08-05"
 excerpt: "Learn why effective self-defense means training your karate techniques to stand strong when it truly matters, not just in perfect practice."
-featuredImage: "/images/blog/if-it-doesnt-work-under-pressure-it-doesnt-work-on-realism-in-karate-training.png"
+featuredImage: "/images/blog/if-it-doesnt-work-under-pressure-it-doesnt-work-on-realism-in-karate-training.webp"
 tags: []
 draft: false
 ---

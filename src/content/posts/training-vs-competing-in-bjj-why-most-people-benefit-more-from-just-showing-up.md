@@ -2,7 +2,7 @@
 title: "Training vs. Competing in BJJ — Why Most People Benefit More From Just Showing Up"
 date: "2026-11-09"
 excerpt: "Competition looks like the point of Brazilian Jiu-Jitsu from the outside. But most people who train never compete — and they get almost everything BJJ has to offer just by showing up."
-featuredImage: "/images/blog/training-vs-competing-in-bjj-why-most-people-benefit-more-from-just-showing-up.png"
+featuredImage: "/images/blog/training-vs-competing-in-bjj-why-most-people-benefit-more-from-just-showing-up.webp"
 tags: []
 draft: false
 ---

@@ -2,7 +2,7 @@
 title: "Movement vs Progress: A Lesson from Brazilian Jiu-Jitsu"
 date: "2026-10-14"
 excerpt: "Being busy in training and actually getting better are two very different things — here's how to tell which one you're doing."
-featuredImage: "/images/blog/movement-vs-progress-a-lesson-from-brazilian-jiu-jitsu.png"
+featuredImage: "/images/blog/movement-vs-progress-a-lesson-from-brazilian-jiu-jitsu.webp"
 tags: []
 draft: false
 ---

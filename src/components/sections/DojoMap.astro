@@ -1,0 +1,31 @@
+---
+import { business } from '../../data/business';
+
+interface Props {
+  aspectRatio?: string;
+  title?: string;
+  class?: string;
+}
+
+const {
+  aspectRatio = '16/9',
+  title = 'Jitsu-Do Karate Newmarket — map',
+  class: className = '',
+} = Astro.props;
+
+const { latitude, longitude } = business.geo;
+const embedSrc = `https://maps.google.com/maps?q=${latitude},${longitude}&hl=en&z=15&output=embed`;
+---
+
+<div class={`overflow-hidden border border-white/12 ${className}`} style={`aspect-ratio: ${aspectRatio};`}>
+  <iframe
+    title={title}
+    src={embedSrc}
+    width="100%"
+    height="100%"
+    loading="lazy"
+    allowfullscreen
+    referrerpolicy="no-referrer-when-downgrade"
+    style="border:0; display:block; filter: grayscale(100%) invert(92%) contrast(88%) brightness(84%);"
+  ></iframe>
+</div>

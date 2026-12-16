@@ -1,43 +1,25 @@
-# Astro Starter Kit: Minimal
+# Jitsu-Do Karate + BJJ (`jitsudo.ca`)
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Static marketing site and blog for **Jitsu-Do Karate + BJJ** in Newmarket, Ontario — built with Astro, Tailwind CSS v4, and Cloudflare Pages.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Commands
 
-## 🚀 Project Structure
+| Command | Action |
+| :--- | :--- |
+| `npm run dev` | Start local dev server at `localhost:4321` |
+| `npm run check` | Type-check Astro and TypeScript files |
+| `npm run build` | Build production static site to `./dist/` |
+| `npm run preview` | Preview built `./dist/` locally |
+| `npm run check:links` | Verify internal links, assets, and image hygiene in `./dist/` |
 
-Inside of your Astro project, you'll see the following folders and files:
+## Architecture & Integrations
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- **Hosting:** Cloudflare Pages (`master` branch). Security headers live in `public/_headers`, redirects in `public/_redirects`.
+- **Schedule & Trial Booking:** Embedded Gymdesk widgets (`src/components/sections/GymdeskSchedule.astro` + `src/scripts/gymdesk-loader.js`). On `localhost`, Gymdesk's widget script redirects to `gymdesk.test`, so the loader automatically shows the fallback contact block during local preview.
+- **Contact Form:** Web3Forms (`src/components/forms/ContactForm.astro`). Requires `PUBLIC_WEB3FORMS_KEY` in the build environment; disables submit gracefully when unset.
+- **AI Chat Widget:** `src/components/ui/ChatWidget.astro` calls same-origin `/api/chat`, proxied by Cloudflare Pages Function `functions/api/chat.js` to `jitsudo-chatbot.vercel.app`.
+- **Analytics:** Cookieless Plausible Analytics (`src/scripts/tracking.js`).
+- **Content:**
+  - Blog posts live in `src/content/posts/*.md` (schema in `src/content.config.ts`).
+  - Shared business details and membership pricing live in `src/data/business.ts` and `src/data/pricing.ts`.
+- **Images:** Store site and blog images as WebP under `public/images/`. Run `scripts/convert-images.py` (or `node scripts/optimize-images.mjs`) when adding new photos so uncompressed PNGs/JPGs don't bloat deploys.

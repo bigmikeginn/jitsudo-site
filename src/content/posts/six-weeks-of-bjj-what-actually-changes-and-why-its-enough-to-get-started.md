@@ -2,7 +2,7 @@
 title: "Six Weeks of BJJ: What Actually Changes — And Why It's Enough to Get Started"
 date: "2026-09-29"
 excerpt: "Six weeks won't make you a grappling expert, but it will change how you move, think, and handle pressure in ways that surprise most beginners."
-featuredImage: "/images/blog/six-weeks-of-bjj-what-actually-changes-and-why-its-enough-to-get-started.png"
+featuredImage: "/images/blog/six-weeks-of-bjj-what-actually-changes-and-why-its-enough-to-get-started.webp"
 tags: []
 draft: false
 ---

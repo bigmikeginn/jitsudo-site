@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jitsudo.ca/sitemap-0.xml
+Sitemap: https://jitsudo.ca/sitemap-index.xml
 
 # Block AI training (per Digital Services Act)
 User-agent: Amazonbot

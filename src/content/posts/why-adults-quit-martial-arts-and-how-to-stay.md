@@ -2,7 +2,7 @@
 title: "Why Adults Quit Martial Arts — and How to Stay"
 date: "2026-10-23"
 excerpt: "Most adults who quit karate don't leave because they stopped caring — they leave for reasons that are completely fixable."
-featuredImage: "/images/blog/why-adults-quit-martial-arts-and-how-to-stay.png"
+featuredImage: "/images/blog/why-adults-quit-martial-arts-and-how-to-stay.webp"
 tags: []
 draft: false
 ---

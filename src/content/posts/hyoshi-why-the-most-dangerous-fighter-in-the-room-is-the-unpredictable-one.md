@@ -2,7 +2,7 @@
 title: "Hyoshi: Why the Most Dangerous Fighter in the Room Is the Unpredictable One"
 date: "2026-09-18"
 excerpt: "Hyoshi is one of karate's most overlooked concepts — and understanding it might change how you think about fighting altogether."
-featuredImage: "/images/blog/hyoshi-why-the-most-dangerous-fighter-in-the-room-is-the-unpredictable-one.png"
+featuredImage: "/images/blog/hyoshi-why-the-most-dangerous-fighter-in-the-room-is-the-unpredictable-one.webp"
 tags: []
 draft: false
 ---

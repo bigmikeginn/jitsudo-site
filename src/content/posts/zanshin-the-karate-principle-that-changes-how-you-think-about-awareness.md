@@ -2,7 +2,7 @@
 title: "Zanshin: The Karate Principle That Changes How You Think About Awareness"
 date: "2026-07-13"
 excerpt: "Discover how \"remaining mind\" in karate isn't just about martial arts, but a practical way to be more present and aware in your everyday life."
-featuredImage: "/images/blog/zanshin-the-karate-principle-that-changes-how-you-think-about-awareness.png"
+featuredImage: "/images/blog/zanshin-the-karate-principle-that-changes-how-you-think-about-awareness.webp"
 tags: []
 draft: false
 ---

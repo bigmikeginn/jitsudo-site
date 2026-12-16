@@ -2,7 +2,7 @@
 title: "Go and Ju: Why the Best Martial Artists Know When to Be Hard and When to Be Soft"
 date: "2026-07-22"
 excerpt: "True strength in martial arts isn't just about power; it's knowing when to yield and when to stand firm."
-featuredImage: "/images/blog/go-and-ju-why-the-best-martial-artists-know-when-to-be-hard-and-when-to-be-soft.png"
+featuredImage: "/images/blog/go-and-ju-why-the-best-martial-artists-know-when-to-be-hard-and-when-to-be-soft.webp"
 tags: []
 draft: false
 ---

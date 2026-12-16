@@ -2,7 +2,7 @@
 title: "Kokyu-Ho: Why How You Breathe Is a Martial Arts Skill"
 date: "2026-07-21"
 excerpt: "Breathing isn't just something your body does automatically; in karate, understanding Kokyu-Ho changes how you move, focus, and generate power."
-featuredImage: "/images/blog/kokyu-ho-why-how-you-breathe-is-a-martial-arts-skill.png"
+featuredImage: "/images/blog/kokyu-ho-why-how-you-breathe-is-a-martial-arts-skill.webp"
 tags: []
 draft: false
 ---

@@ -1,0 +1,130 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import Hero from '../../../components/sections/Hero.astro';
+import AnimatedBg from '../../../components/ui/AnimatedBg.astro';
+import { BLOG_TOPICS, estimateReadingTime, getPostTopics, type BlogTopic, type PostEntry } from '../../../lib/blog';
+
+export async function getStaticPaths() {
+  const allPosts = await getCollection('posts', ({ data }) => !data.draft);
+  const sorted = allPosts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+  return BLOG_TOPICS.map((topic) => {
+    const topicPosts = sorted.filter((post) =>
+      getPostTopics(post).some((t) => t.slug === topic.slug)
+    );
+    return {
+      params: { topic: topic.slug },
+      props: { topic, posts: topicPosts },
+    };
+  }).filter((entry) => entry.props.posts.length > 0);
+}
+
+interface Props {
+  topic: BlogTopic;
+  posts: PostEntry[];
+}
+
+const { topic, posts } = Astro.props;
+---
+
+<Layout
+  title={`${topic.label} Articles — Jitsu-Do Karate Newmarket`}
+  description={topic.description}
+>
+  <Hero
+    eyebrow="Dojo Blog · Topic"
+    headline={topic.label}
+    body={topic.description}
+    minHeight="min-h-[38vh]"
+  />
+
+  <section class="relative py-16 bg-charcoal overflow-hidden">
+    <AnimatedBg />
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Topic filter bar -->
+      <nav aria-label="Blog topics" class="flex flex-wrap gap-2 mb-12">
+        <a
+          href="/blog"
+          class="font-mono text-xs tracking-[0.15em] uppercase px-4 py-2 border border-white/15 text-white/65 hover:text-white hover:border-accent/60 transition-colors"
+        >
+          All Posts
+        </a>
+        {BLOG_TOPICS.map((t) => {
+          const active = t.slug === topic.slug;
+          return (
+            <a
+              href={`/blog/topic/${t.slug}`}
+              aria-current={active ? 'page' : undefined}
+              class={`font-mono text-xs tracking-[0.15em] uppercase px-4 py-2 border transition-colors ${
+                active
+                  ? 'border-accent bg-accent text-white'
+                  : 'border-white/15 text-white/65 hover:text-white hover:border-accent/60'
+              }`}
+            >
+              {t.label}
+            </a>
+          );
+        })}
+      </nav>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {posts.map((post) => {
+          const dateStr = post.data.date.toLocaleDateString('en-CA', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+          });
+          const readingMins = estimateReadingTime(post.body);
+          const postTopics = getPostTopics(post).slice(0, 2);
+          return (
+            <article class="tilt-card group bg-surface border border-white/10 flex flex-col overflow-hidden hover:border-accent/40 transition-colors">
+              {post.data.featuredImage && post.data.featuredImage !== '/images/placeholder.jpg' && (
+                <a href={`/blog/${post.id}`} class="block aspect-[16/9] overflow-hidden">
+                  <img
+                    src={post.data.featuredImage}
+                    alt={post.data.title}
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                    width="800"
+                    height="450"
+                  />
+                </a>
+              )}
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center gap-3 font-mono text-xs tracking-widest uppercase text-white/50 mb-3">
+                  <time datetime={post.data.date.toISOString()}>{dateStr}</time>
+                  <span aria-hidden="true">·</span>
+                  <span>{readingMins} min read</span>
+                </div>
+                <h2 class="text-xl font-semibold tracking-tight leading-snug mb-3 flex-1">
+                  <a href={`/blog/${post.id}`} class="hover:text-accent transition-colors">{post.data.title}</a>
+                </h2>
+                <p class="text-sm text-white/65 leading-relaxed mb-5 line-clamp-3">{post.data.excerpt}</p>
+                <div class="flex flex-wrap gap-2 mb-5">
+                  {postTopics.map((t) => (
+                    <a
+                      href={`/blog/topic/${t.slug}`}
+                      class="text-xs px-2 py-0.5 bg-white/5 text-white/60 border border-white/10 hover:border-accent/50 hover:text-white transition-colors"
+                    >
+                      {t.label}
+                    </a>
+                  ))}
+                </div>
+                <a
+                  href={`/blog/${post.id}`}
+                  class="inline-flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase text-accent hover:text-white transition-colors mt-auto"
+                >
+                  Read More
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -2,7 +2,7 @@
 title: "Why Stretching Is a Skill, Not a Warmup Tax"
 date: "2026-12-14"
 excerpt: "Have you ever viewed stretching as a necessary evil before your real workout begins? What if it's not a burdensome obligation, but an essential skill that can elevate your entire practice?"
-featuredImage: "/images/blog/why-stretching-is-a-skill-not-a-warmup-tax.png"
+featuredImage: "/images/blog/why-stretching-is-a-skill-not-a-warmup-tax.webp"
 tags: ["martial arts", "karate", "BJJ", "stretching", "Newmarket"]
 draft: false
 ---

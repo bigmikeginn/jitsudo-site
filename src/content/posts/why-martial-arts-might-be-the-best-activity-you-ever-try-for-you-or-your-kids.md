@@ -2,7 +2,7 @@
 title: "Why Martial Arts Might Be the Best Activity You Ever Try — For You or Your Kids"
 date: "2026-12-07"
 excerpt: "Have you ever considered that martial arts could change your life in ways you never expected? Whether you're an adult looking for a new challenge or a parent looking for a healthy outlet for your child, martial arts might be just what you need."
-featuredImage: "/images/blog/why-martial-arts-might-be-the-best-activity-you-ever-try-for-you-or-your-kids.png"
+featuredImage: "/images/blog/why-martial-arts-might-be-the-best-activity-you-ever-try-for-you-or-your-kids.webp"
 tags: ["martial arts", "karate", "BJJ", "kids", "Newmarket"]
 draft: false
 ---

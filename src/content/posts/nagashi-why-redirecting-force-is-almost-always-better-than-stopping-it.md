@@ -2,7 +2,7 @@
 title: "Nagashi: Why Redirecting Force Is Almost Always Better Than Stopping It"
 date: "2026-09-16"
 excerpt: "Blocking a punch head-on might feel satisfying, but there's a smarter way to deal with incoming force — and it starts with a Japanese concept called nagashi."
-featuredImage: "/images/blog/nagashi-why-redirecting-force-is-almost-always-better-than-stopping-it.png"
+featuredImage: "/images/blog/nagashi-why-redirecting-force-is-almost-always-better-than-stopping-it.webp"
 tags: []
 draft: false
 ---

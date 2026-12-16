@@ -1,7 +1,7 @@
 ---
 title: "Youth Programs"
 description: "Teen martial arts in Newmarket. Advanced Karate and BJJ curriculum building resilience, accountability, and real skills for ages 12-17."
-ogImage: "/images/cameron-niseishi-fcIEm1xh5DdhCaIN.jpg"
+ogImage: "/images/cameron-niseishi-fcIEm1xh5DdhCaIN.webp"
 ---
 AGES 13–17 · NEWMARKET
 
@@ -17,7 +17,7 @@ CAPABILITY
 
 We move beyond basic coordination. Students learn the biomechanics of Chito-Ryu and BJJ, building a genuine physical foundation.
 
-[Book Free Trial Class](/trial-class/) ![Youth karate at Jitsu-Do Newmarket](/images/cameron-niseishi-fcIEm1xh5DdhCaIN.jpg)
+[Book Free Trial Class](/trial-class/) ![Youth karate at Jitsu-Do Newmarket](/images/cameron-niseishi-fcIEm1xh5DdhCaIN.webp)
 
 ## ACCOUNTABILITY
 
@@ -35,7 +35,7 @@ IS FOR
 
 Teenagers who want something more demanding and more rewarding than recreational sports. No experience required — complete beginners are welcome.
 
-![Youth BJJ training at Jitsu-Do Newmarket](/images/cameron-throwing-sensei-c24NNNY01tl3OwG8.jpg)
+![Youth BJJ training at Jitsu-Do Newmarket](/images/cameron-throwing-sensei-c24NNNY01tl3OwG8.webp)
 
 ## THE GROUND  
 GAME

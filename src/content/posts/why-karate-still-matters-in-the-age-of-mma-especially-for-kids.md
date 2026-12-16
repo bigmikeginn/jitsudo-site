@@ -2,7 +2,7 @@
 title: "Why Karate Still Matters in the Age of MMA — Especially for Kids"
 date: "2026-11-30"
 excerpt: "Have you ever wondered if traditional martial arts like karate still hold value amidst the popularity of mixed martial arts (MMA)? As we navigate 2026, let's explore why karate remains essential — especially for kids."
-featuredImage: "/images/blog/why-karate-still-matters-in-the-age-of-mma-especially-for-kids.png"
+featuredImage: "/images/blog/why-karate-still-matters-in-the-age-of-mma-especially-for-kids.webp"
 tags: []
 draft: false
 ---

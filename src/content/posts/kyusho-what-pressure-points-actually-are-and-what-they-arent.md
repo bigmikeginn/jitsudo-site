@@ -2,7 +2,7 @@
 title: "Kyusho: What Pressure Points Actually Are — And What They Aren't"
 date: "2026-07-28"
 excerpt: "Cut through the myths about pressure points and understand their true role in martial arts training and self-defense."
-featuredImage: "/images/blog/kyusho-what-pressure-points-actually-are-and-what-they-arent.png"
+featuredImage: "/images/blog/kyusho-what-pressure-points-actually-are-and-what-they-arent.webp"
 tags: []
 draft: false
 ---

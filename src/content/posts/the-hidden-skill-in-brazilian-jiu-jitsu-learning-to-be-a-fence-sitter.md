@@ -2,7 +2,7 @@
 title: "The Hidden Skill in Brazilian Jiu-Jitsu: Learning to Be a Fence Sitter"
 date: "2026-09-29"
 excerpt: "In BJJ, the ability to stay comfortable in uncertainty is just as important as knowing any submission — here is why."
-featuredImage: "/images/blog/the-hidden-skill-in-brazilian-jiu-jitsu-learning-to-be-a-fence-sitter.png"
+featuredImage: "/images/blog/the-hidden-skill-in-brazilian-jiu-jitsu-learning-to-be-a-fence-sitter.webp"
 tags: []
 draft: false
 ---

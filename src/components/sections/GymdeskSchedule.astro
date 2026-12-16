@@ -1,0 +1,225 @@
+---
+import { business } from '../../data/business';
+
+interface Props {
+  gymId?: string;
+  visibleSchedule: string;
+  defaultSchedule?: string;
+  program?: string;
+  loadingText?: string;
+  fallbackText?: string;
+}
+
+const {
+  gymId = 'AyGZN',
+  visibleSchedule,
+  defaultSchedule = 'all',
+  program = 'all',
+  loadingText = 'Loading class schedule…',
+  fallbackText = 'Having trouble loading the schedule? Contact us directly:',
+} = Astro.props;
+---
+
+<p id="gymdesk-loading" role="status" class="text-white/60 mb-4 text-sm">{loadingText}</p>
+<div class="gymdesk-wrap">
+  <div
+    id="gymdesk-widget"
+    class="gymdesk-schedule"
+    attr-gym={gymId}
+    attr-visible_schedule={visibleSchedule}
+    attr-default_schedule={defaultSchedule}
+    attr-program={program}
+  ></div>
+</div>
+<!-- Shown only if Gymdesk widget fails to render within 8s -->
+<div id="gymdesk-fallback" hidden class="mt-6 p-6 border border-white/10 text-center">
+  <p class="text-white/70 mb-4">{fallbackText}</p>
+  <div class="flex flex-col sm:flex-row gap-3 justify-center">
+    <a
+      href={`tel:${business.phone}`}
+      class="inline-block px-6 py-3 bg-accent text-white text-sm tracking-widest uppercase font-display"
+    >
+      Call {business.phoneDisplay}
+    </a>
+    <a
+      href={`mailto:${business.email}`}
+      class="inline-block px-6 py-3 border border-white/30 text-white text-sm tracking-widest uppercase font-display"
+    >
+      Email Us
+    </a>
+  </div>
+</div>
+
+<style is:global>
+  /* Gymdesk widget — light entries, clean look */
+  .gymdesk-wrap {
+    background: #f5f3ee;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0;
+    border-radius: 0;
+    overflow: hidden;
+  }
+  /* Force iframe to full container width regardless of Gymdesk's own CSS */
+  .gymdesk-wrap iframe,
+  #gymdesk-widget iframe {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+  }
+  /* Override teal "today" indicator with brand red */
+  .gymdesk-wrap [style*="rgb(38, 200, 169)"],
+  .gymdesk-wrap [style*="rgb(0, 200"],
+  .gymdesk-wrap [style*="#26c8a9"],
+  .gymdesk-wrap [style*="teal"],
+  .gymdesk-wrap [style*="#00bcd4"] {
+    background: #b71c1c !important;
+    background-color: #b71c1c !important;
+    color: #fff !important;
+  }
+  /* Today indicator — change teal circle to brand red */
+  .gymdesk-wrap [class*="today"],
+  .gymdesk-wrap [class*="Today"],
+  .gymdesk-wrap [class*="active"],
+  .gymdesk-wrap [class*="Active"],
+  .gymdesk-wrap [class*="selected"],
+  .gymdesk-wrap [class*="Selected"] {
+    background: #b71c1c !important;
+    background-color: #b71c1c !important;
+    color: #fff !important;
+  }
+  /* Typography */
+  .gymdesk-wrap,
+  .gymdesk-wrap * {
+    font-family: 'Inter Variable', -apple-system, sans-serif !important;
+  }
+  /* Remove rounded corners for site's sharp aesthetic */
+  .gymdesk-wrap *,
+  .gymdesk-wrap div,
+  .gymdesk-wrap button,
+  .gymdesk-wrap a {
+    border-radius: 0 !important;
+  }
+  /* Day name (MON/TUE/etc) — uppercase tracking */
+  .gymdesk-wrap [class*="day-name"],
+  .gymdesk-wrap [class*="DayName"],
+  .gymdesk-wrap [class*="weekday"],
+  .gymdesk-wrap [class*="Weekday"] {
+    text-transform: uppercase !important;
+    letter-spacing: 0.18em !important;
+    font-size: 0.7rem !important;
+    font-weight: 500 !important;
+  }
+  /* Day number */
+  .gymdesk-wrap [class*="day-number"],
+  .gymdesk-wrap [class*="DayNumber"],
+  .gymdesk-wrap [class*="date"],
+  .gymdesk-wrap [class*="Date"] {
+    font-family: 'Aldrich', sans-serif !important;
+    font-weight: 600 !important;
+  }
+  /* Class card — light cream with subtle border, red accent stripe */
+  .gymdesk-wrap [class*="event"],
+  .gymdesk-wrap [class*="Event"],
+  .gymdesk-wrap [class*="lesson"],
+  .gymdesk-wrap [class*="Lesson"],
+  .gymdesk-wrap [class*="class-block"],
+  .gymdesk-wrap [class*="ClassBlock"] {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #1a1a1a !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    border-left: 3px solid #b71c1c !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+    transition: all 0.2s !important;
+  }
+  .gymdesk-wrap [class*="event"] *,
+  .gymdesk-wrap [class*="Event"] *,
+  .gymdesk-wrap [class*="lesson"] *,
+  .gymdesk-wrap [class*="Lesson"] * {
+    color: #1a1a1a !important;
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+  .gymdesk-wrap [class*="event"]:hover,
+  .gymdesk-wrap [class*="Event"]:hover,
+  .gymdesk-wrap [class*="lesson"]:hover,
+  .gymdesk-wrap [class*="Lesson"]:hover {
+    border-color: #b71c1c !important;
+    box-shadow: 0 4px 14px rgba(183, 28, 28, 0.18) !important;
+    transform: translateY(-1px);
+  }
+  /* Times — monospace, dark gray */
+  .gymdesk-wrap [class*="time"],
+  .gymdesk-wrap [class*="Time"] {
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 0.78rem !important;
+    letter-spacing: 0.02em !important;
+    color: #555 !important;
+  }
+  /* Class title — Aldrich, dark */
+  .gymdesk-wrap [class*="title"],
+  .gymdesk-wrap [class*="Title"],
+  .gymdesk-wrap [class*="name"],
+  .gymdesk-wrap [class*="Name"] {
+    font-family: 'Aldrich', sans-serif !important;
+    font-weight: 600 !important;
+    color: #1a1a1a !important;
+    letter-spacing: 0.01em !important;
+  }
+  /* Instructor name — subtle */
+  .gymdesk-wrap [class*="instructor"],
+  .gymdesk-wrap [class*="Instructor"],
+  .gymdesk-wrap [class*="staff"],
+  .gymdesk-wrap [class*="Staff"] {
+    color: #666 !important;
+    font-size: 0.78rem !important;
+  }
+  /* Buttons — brand red */
+  .gymdesk-wrap button {
+    background: #b71c1c !important;
+    color: #fff !important;
+    border: none !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    font-size: 0.72rem !important;
+    padding: 0.6rem 1rem !important;
+    transition: all 0.2s !important;
+  }
+  .gymdesk-wrap button:hover {
+    background: #e53935 !important;
+  }
+  /* Links — brand red */
+  .gymdesk-wrap a {
+    color: #b71c1c !important;
+    text-decoration: none !important;
+  }
+  .gymdesk-wrap a:hover {
+    color: #e53935 !important;
+  }
+  /* Day header row — clean cream, bordered */
+  .gymdesk-wrap [class*="header"],
+  .gymdesk-wrap [class*="Header"] {
+    background: #f5f3ee !important;
+    background-color: #f5f3ee !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1) !important;
+  }
+  /* Toolbar (top bar) — match cream */
+  .gymdesk-wrap [class*="toolbar"],
+  .gymdesk-wrap [class*="Toolbar"],
+  .gymdesk-wrap [class*="navbar"],
+  .gymdesk-wrap [class*="NavBar"] {
+    background: #f5f3ee !important;
+    background-color: #f5f3ee !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  }
+  /* Scrollbar */
+  .gymdesk-wrap ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .gymdesk-wrap ::-webkit-scrollbar-thumb {
+    background: rgba(183, 28, 28, 0.5);
+  }
+</style>
+
+<script src="../../scripts/gymdesk-loader.js"></script>

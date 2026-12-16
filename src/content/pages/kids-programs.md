@@ -1,7 +1,7 @@
 ---
 title: "Kids Programs"
 description: "Kids karate and jiu-jitsu classes in Newmarket. Foundational discipline, focus, and respect for children. Free trial class available."
-ogImage: "/images/3x-seiza-hzWGsz3r226OhdrB.jpg"
+ogImage: "/images/3x-seiza-hzWGsz3r226OhdrB.webp"
 ---
 AGES 6–12 · NEWMARKET
 
@@ -14,7 +14,7 @@ STANDARD
 
 Discipline is not about punishment — it’s about protocol. Our students learn the bow-in culture and the importance of listening and following technical instruction from day one.
 
-![Kids karate class at Jitsu-Do Newmarket](/images/3x-seiza-hzWGsz3r226OhdrB.jpg)
+![Kids karate class at Jitsu-Do Newmarket](/images/3x-seiza-hzWGsz3r226OhdrB.webp)
 
 ## SAFE  
 BOUNDARIES
@@ -26,7 +26,7 @@ FOUNDATION
 
 The best time to build a scaffold for a disciplined life is during the formative years. The habits built here carry forward into academics, sport, and character.
 
-![Kids jiu-jitsu at Jitsu-Do Newmarket](/images/harrison-hip-toss-eOo9x8cW5NLwYzAL.jpg)
+![Kids jiu-jitsu at Jitsu-Do Newmarket](/images/harrison-hip-toss-eOo9x8cW5NLwYzAL.webp)
 
 ## WHO IT  
 IS FOR

@@ -32,8 +32,8 @@ const socialLinks = [
             src="/images/karate-logo-white-text-oHuRP0peEmmhqRFY-200.webp"
             alt="Jitsu-Do Karate"
             class="h-16 w-auto"
-            width="400"
-            height="100"
+            width="200"
+            height="50"
           />
         </a>
         <p class="text-sm text-white/55 leading-relaxed mb-8 max-w-xs">
@@ -44,6 +44,8 @@ const socialLinks = [
           {socialLinks.map((s) => (
             <a
               href={s.href}
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label={s.label}
               class="w-10 h-10 border border-white/20 flex items-center justify-center text-white/55 hover:text-white hover:border-white/60 transition-colors text-xs font-display tracking-widest"
             >
@@ -108,7 +110,7 @@ const socialLinks = [
               {business.address.street}<br />
               {business.address.city}, {business.address.region}<br />
               <a
-                href="https://www.google.com/maps/search/?api=1&query=1211+Gorham+Street+Unit+5+Newmarket+Ontario"
+                href={business.mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="text-white/65 hover:text-white transition-colors text-xs mt-1 inline-block"

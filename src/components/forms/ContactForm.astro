@@ -8,8 +8,8 @@ const { action, heading } = Astro.props;
 const web3Key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 const configured = Boolean(web3Key);
 
-const inputClass = 'w-full bg-surface-2 border border-white/15 text-white text-sm px-4 py-3 placeholder-white/30 focus:outline-none focus:border-accent transition-colors';
-const labelClass = 'block text-xs tracking-[0.15em] uppercase text-white/55 mb-2';
+const inputClass = 'w-full bg-surface-2 border border-white/15 text-white text-sm px-4 py-3 placeholder-white/45 focus:outline-none focus:border-accent transition-colors';
+const labelClass = 'block text-xs tracking-[0.15em] uppercase text-white/65 mb-2';
 ---
 
 <div>
@@ -72,9 +72,9 @@ const labelClass = 'block text-xs tracking-[0.15em] uppercase text-white/55 mb-2
     >
       Send Message
     </button>
-    <p id="contact-form-note" class="text-xs text-white/35 text-center">
-      {!configured && <span class="block text-amber-200/80 mb-2">Online contact is temporarily unavailable. Please call or email us.</span>}
-      Or call us at <a href="tel:+19052359119" class="text-white/60 hover:text-white">(905) 235-9119</a>
+    <p id="contact-form-note" class="text-xs text-white/55 text-center">
+      {!configured && <span class="block text-amber-200/90 mb-2">Online contact is temporarily unavailable. Please call or email us.</span>}
+      Or call us at <a href="tel:+19052359119" class="text-white/80 hover:text-white underline underline-offset-2">(905) 235-9119</a>
     </p>
   </form>
 </div>

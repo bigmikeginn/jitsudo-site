@@ -2,7 +2,7 @@
 title: "Why Fitness Training Is Part of Martial Arts, Not Separate From It"
 date: "2026-06-23"
 excerpt: "Have you ever wondered why martial arts academies emphasize fitness training alongside techniques? It’s not just about breaking a sweat or getting in shape"
-featuredImage: "/images/blog/why-fitness-training-is-part-of-martial-arts-not-separate-from-it.png"
+featuredImage: "/images/blog/why-fitness-training-is-part-of-martial-arts-not-separate-from-it.webp"
 tags: []
 draft: false
 ---

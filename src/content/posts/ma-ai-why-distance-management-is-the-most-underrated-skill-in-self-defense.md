@@ -2,7 +2,7 @@
 title: "Ma-Ai: Why Distance Management Is the Most Underrated Skill in Self-Defense"
 date: "2026-09-19"
 excerpt: "Most people think self-defense is about what you do when someone grabs you. It's actually about what you do before that ever happens."
-featuredImage: "/images/blog/ma-ai-why-distance-management-is-the-most-underrated-skill-in-self-defense.png"
+featuredImage: "/images/blog/ma-ai-why-distance-management-is-the-most-underrated-skill-in-self-defense.webp"
 tags: []
 draft: false
 ---

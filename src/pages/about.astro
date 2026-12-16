@@ -5,6 +5,7 @@ import Badge from '../components/ui/Badge.astro';
 import CTABand from '../components/sections/CTABand.astro';
 import AnimatedBg from '../components/ui/AnimatedBg.astro';
 import KanjiDecor from '../components/ui/KanjiDecor.astro';
+import DojoMap from '../components/sections/DojoMap.astro';
 import { business } from '../data/business';
 
 const credentials = [
@@ -146,7 +147,7 @@ const influences = [
             <p class="font-mono text-xs tracking-[0.2em] uppercase text-white/50 mb-2">Address</p>
             <p class="mb-3 leading-relaxed">{business.address.street}<br />{business.address.city}, {business.address.region} {business.address.postalCode}</p>
             <a
-              href="https://www.google.com/maps/search/?api=1&query=1211+Gorham+Street+Unit+5+Newmarket+Ontario"
+              href={business.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center gap-1.5 text-xs text-accent hover:text-white transition-colors font-mono tracking-[0.15em] uppercase"
@@ -173,17 +174,7 @@ const influences = [
         </div>
 
         <!-- Google Map -->
-        <div class="lg:col-span-3 border border-white/12 overflow-hidden" style="aspect-ratio: 4/3;">
-          <iframe
-            title="Jitsu-Do Karate Newmarket — map"
-            src="https://maps.google.com/maps?q=44.05864,-79.42382&hl=en&z=15&output=embed"
-            width="100%"
-            height="100%"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            style="border:0; display:block; filter: grayscale(100%) invert(92%) contrast(88%) brightness(84%);"
-          ></iframe>
-        </div>
+        <DojoMap aspectRatio="4/3" class="lg:col-span-3" title="Jitsu-Do Karate Newmarket — map" />
 
       </div>
     </div>

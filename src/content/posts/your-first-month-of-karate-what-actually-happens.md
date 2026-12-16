@@ -2,7 +2,7 @@
 title: "Your First Month of Karate: What Actually Happens"
 date: "2026-10-21"
 excerpt: "Most people show up to their first karate class with no idea what to expect — here is an honest look at what the first month is really like."
-featuredImage: "/images/blog/your-first-month-of-karate-what-actually-happens.png"
+featuredImage: "/images/blog/your-first-month-of-karate-what-actually-happens.webp"
 tags: []
 draft: false
 ---

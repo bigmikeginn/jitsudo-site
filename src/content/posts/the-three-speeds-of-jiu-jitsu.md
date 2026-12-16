@@ -2,7 +2,7 @@
 title: "The Three Speeds of Jiu-Jitsu"
 date: "2026-09-30"
 excerpt: "Most people think martial arts training is about going faster. At Jitsu-Do, we teach three distinct speeds — and the slowest one might be the most important."
-featuredImage: "/images/blog/the-three-speeds-of-jiu-jitsu.png"
+featuredImage: "/images/blog/the-three-speeds-of-jiu-jitsu.webp"
 tags: []
 draft: false
 ---

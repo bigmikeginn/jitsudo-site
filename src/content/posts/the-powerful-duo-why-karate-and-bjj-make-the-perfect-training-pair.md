@@ -2,7 +2,7 @@
 title: "The Powerful Duo: Why Karate and BJJ Make the Perfect Training Pair"
 date: "2026-11-23"
 excerpt: "Have you ever wondered why more martial arts schools are blending Karate with Brazilian Jiu-Jitsu (BJJ)? It's not just a trend; it's a transformative combination."
-featuredImage: "/images/blog/the-powerful-duo-why-karate-and-bjj-make-the-perfect-training-pair.png"
+featuredImage: "/images/blog/the-powerful-duo-why-karate-and-bjj-make-the-perfect-training-pair.webp"
 tags: []
 draft: false
 ---

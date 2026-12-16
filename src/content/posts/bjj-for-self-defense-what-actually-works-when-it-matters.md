@@ -2,7 +2,7 @@
 title: "BJJ for Self-Defense: What Actually Works When It Matters"
 date: "2026-11-16"
 excerpt: "What do you do when the theory of self-defense clashes with the reality of a tense situation? Are you really prepared if things go sideways?"
-featuredImage: "/images/blog/bjj-for-self-defense-what-actually-works-when-it-matters.png"
+featuredImage: "/images/blog/bjj-for-self-defense-what-actually-works-when-it-matters.webp"
 tags: []
 draft: false
 ---

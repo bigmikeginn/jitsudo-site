@@ -2,7 +2,7 @@
 title: "Why Training Martial Arts as a Family Might Be the Best Decision You Make Together"
 date: "2026-06-30"
 excerpt: "Have you ever wondered how to bring your family closer while staying active and learning valuable life skills? Imagine finding a shared activity that combi"
-featuredImage: "/images/blog/why-training-martial-arts-as-a-family-might-be-the-best-decision-you-make-togeth.png"
+featuredImage: "/images/blog/why-training-martial-arts-as-a-family-might-be-the-best-decision-you-make-togeth.webp"
 tags: []
 draft: false
 ---

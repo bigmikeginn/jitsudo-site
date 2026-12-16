@@ -8,6 +8,11 @@ export const business = {
     postalCode: 'L3Y 8Y3',
     country: 'CA',
   },
+  geo: {
+    latitude: 44.05864,
+    longitude: -79.42382,
+  },
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=1211+Gorham+Street+Unit+5+Newmarket+Ontario',
   phone: '+1-905-235-9119',
   phoneDisplay: '(905) 235-9119',
   email: 'sensei@karatenewmarket.com',

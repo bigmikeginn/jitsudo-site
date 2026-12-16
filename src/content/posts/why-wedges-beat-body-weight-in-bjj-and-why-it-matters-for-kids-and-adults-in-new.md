@@ -2,7 +2,7 @@
 title: "Why Wedges Beat Body Weight in BJJ — And Why It Matters for Kids and Adults in Newmarket"
 date: "2026-05-05"
 excerpt: "Have you ever wondered why some people can handle themselves on the mat regardless of size? It's not about brute strength — it's about technique. Understan"
-featuredImage: "/images/blog/why-wedges-beat-body-weight-in-bjj-and-why-it-matters-for-kids-and-adults-in-new.png"
+featuredImage: "/images/blog/why-wedges-beat-body-weight-in-bjj-and-why-it-matters-for-kids-and-adults-in-new.webp"
 tags: []
 draft: false
 ---

@@ -2,7 +2,7 @@
 title: "How to Choose a Martial Arts School: Green Flags and Red Flags"
 date: "2026-10-16"
 excerpt: "Not every martial arts school is what it appears to be — here is what to actually look for before you sign anything."
-featuredImage: "/images/blog/how-to-choose-a-martial-arts-school-green-flags-and-red-flags.png"
+featuredImage: "/images/blog/how-to-choose-a-martial-arts-school-green-flags-and-red-flags.webp"
 tags: []
 draft: false
 ---

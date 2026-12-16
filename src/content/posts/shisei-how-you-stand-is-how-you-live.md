@@ -2,7 +2,7 @@
 title: "Shisei: How You Stand Is How You Live"
 date: "2026-09-16"
 excerpt: "Your posture in the dojo reveals more about your mindset than you might expect — and fixing it changes more than just how you look."
-featuredImage: "/images/blog/shisei-how-you-stand-is-how-you-live.png"
+featuredImage: "/images/blog/shisei-how-you-stand-is-how-you-live.webp"
 tags: []
 draft: false
 ---

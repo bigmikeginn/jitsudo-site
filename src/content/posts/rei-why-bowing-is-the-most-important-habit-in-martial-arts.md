@@ -2,7 +2,7 @@
 title: "Rei: Why Bowing Is the Most Important Habit in Martial Arts"
 date: "2026-07-30"
 excerpt: "Before any punch or kick, we bow. Discover why this simple gesture is the foundation of true martial arts practice and its lasting impact."
-featuredImage: "/images/blog/rei-why-bowing-is-the-most-important-habit-in-martial-arts.png"
+featuredImage: "/images/blog/rei-why-bowing-is-the-most-important-habit-in-martial-arts.webp"
 tags: []
 draft: false
 ---

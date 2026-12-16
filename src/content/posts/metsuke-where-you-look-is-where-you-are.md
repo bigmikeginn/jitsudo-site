@@ -2,7 +2,7 @@
 title: "Metsuke: Where You Look Is Where You Are"
 date: "2026-09-14"
 excerpt: "Metsuke is a karate concept about where you direct your gaze — and it turns out that simple idea changes everything about how you train and think."
-featuredImage: "/images/blog/metsuke-where-you-look-is-where-you-are.png"
+featuredImage: "/images/blog/metsuke-where-you-look-is-where-you-are.webp"
 tags: []
 draft: false
 ---

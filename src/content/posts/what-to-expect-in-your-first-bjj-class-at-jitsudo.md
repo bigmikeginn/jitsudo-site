@@ -2,7 +2,7 @@
 title: "What to Expect in Your First BJJ Class at Jitsudo"
 date: "2026-09-18"
 excerpt: "Walking into your first BJJ class feels intimidating — here's exactly what happens so you can show up ready and relaxed."
-featuredImage: "/images/blog/what-to-expect-in-your-first-bjj-class-at-jitsudo.png"
+featuredImage: "/images/blog/what-to-expect-in-your-first-bjj-class-at-jitsudo.webp"
 tags: []
 draft: false
 ---

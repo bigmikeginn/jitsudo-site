@@ -2,7 +2,7 @@
 title: "Bunkai: Why Kata Is a Lot More Than It Looks"
 date: "2026-08-04"
 excerpt: "Kata often appears to be a solo dance, but its true purpose is revealed through Bunkai, making every movement practical and meaningful."
-featuredImage: "/images/blog/bunkai-why-kata-is-a-lot-more-than-it-looks.png"
+featuredImage: "/images/blog/bunkai-why-kata-is-a-lot-more-than-it-looks.webp"
 tags: []
 draft: false
 ---
