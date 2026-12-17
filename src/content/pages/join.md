@@ -1,6 +1,6 @@
 ---
 title: "Join Now"
-description: "Ready to start training? Join Jitsu-Do Karate in Newmarket. Choose Core, Elite, or Basic membership and begin your martial arts journey today."
+description: "Ready to start training? Join Jitsu-Do Karate in Newmarket. Choose Basic or Core membership and begin your martial arts journey today."
 ---
 NO COMMITMENT REQUIRED
 

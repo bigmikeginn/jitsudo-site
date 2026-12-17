@@ -17,7 +17,7 @@ const steps = [
   {
     num: '02',
     title: 'Choose Your Membership',
-    body: 'After your trial, choose the plan that fits your goals — Basic, Core, or Elite. View pricing on the schedule page.',
+    body: 'After your trial, choose the plan that fits your goals — Basic or Core. View pricing on the schedule page.',
     cta: { label: 'See Pricing', href: '/schedule' },
   },
   {
@@ -29,6 +29,7 @@ const steps = [
 ];
 
 const plans = pricingPlans.map((plan) => ({
+  eyebrow: plan.eyebrow,
   name: plan.name,
   price: `${plan.price}${plan.cadence}`,
   note: plan.note,
@@ -96,9 +97,10 @@ const plans = pricingPlans.map((plan) => ({
       <Badge label="Membership Tiers" class="mb-4 block" />
       <h2 class="text-4xl font-semibold tracking-tight mb-4">Pick Your Level</h2>
       <p class="text-white/60 text-sm mb-10">All plans include Karate and BJJ. <a href="/schedule" class="text-accent hover:text-white transition-colors">Full pricing details →</a></p>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
         {plans.map((plan) => (
           <div class={`border ${plan.highlight ? 'border-accent bg-accent/5' : 'border-white/10 bg-surface-2'} p-6`}>
+            <p class={`text-xs tracking-[0.2em] uppercase mb-2 ${plan.highlight ? 'text-accent' : 'text-white/55'}`}>{plan.eyebrow}</p>
             <h3 class={`text-xl font-semibold mb-1 ${plan.highlight ? 'text-accent' : ''}`}>{plan.name}</h3>
             <p class="font-display text-2xl mb-2">{plan.price}</p>
             <p class="text-xs text-white/50 leading-relaxed">{plan.note}</p>

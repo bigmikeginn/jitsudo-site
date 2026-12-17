@@ -34,19 +34,6 @@ export const plans: Plan[] = [
     ],
     highlighted: true,
   },
-  {
-    eyebrow: 'Premium',
-    name: 'Elite',
-    price: '$209.99',
-    cadence: '/mo',
-    note: 'Fastest progress',
-    features: [
-      'Everything in Core',
-      '1 private lesson/month (30 min)',
-      '15% gear discount',
-    ],
-    highlighted: false,
-  },
 ];
 
 // Lowest published monthly membership price, for lightweight cross-page mentions.

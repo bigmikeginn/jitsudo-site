@@ -10,13 +10,13 @@ import { plans } from '../data/pricing';
 ---
 <Layout
   title="Schedule & Pricing — Jitsu-Do Karate Newmarket"
-  description="Class schedule and membership pricing for Jitsu-Do Karate in Newmarket. Core, Elite, and Basic plans from $129.99/mo. No signup fees on Core."
+  description="Class schedule and membership pricing for Jitsu-Do Karate in Newmarket. Basic and Core plans from $129.99/mo. No signup fees on Core."
 >
   <Hero
     eyebrow="Schedule + Pricing"
     headline="Train On Your"
     accentLine="Schedule"
-    body="Consistency is the only path to mastery. Whether you train twice a week or take private classes, we've got you covered."
+    body="Consistency is the only path to mastery. Whether you train twice a week or every day the mat is open, we've got you covered."
     primaryCta={{ label: 'Start Free Trial', href: '/trial' }}
     bgImage="/images/heather-kote-mawashi.webp"
     bgImagePosition="75% top"
@@ -40,19 +40,19 @@ import { plans } from '../data/pricing';
     <AnimatedBg />
     <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
       <Badge label="Tuition & Memberships" class="mb-4 block" />
-      <h2 class="text-4xl font-semibold tracking-tight mb-8">Three Streams. One Standard.</h2>
+      <h2 class="text-4xl font-semibold tracking-tight mb-8">Two Streams. One Standard.</h2>
       <p class="text-white/75 leading-relaxed mb-4">
-        We offer three membership streams depending on your investment and commitment. <strong class="text-white">Elite</strong> is our premium experience for students who want the fastest progress. <strong class="text-white">Core</strong> is the complete Jitsu-Do experience and our most popular tier. <strong class="text-white">Basic</strong> is a simple way to get started.
+        We offer two membership streams depending on your investment and commitment. <strong class="text-white">Core</strong> is the complete Jitsu-Do experience and our most popular tier. <strong class="text-white">Basic</strong> is a simple way to get started.
       </p>
       <p class="text-white/75 leading-relaxed">
         Every new student begins with a <strong class="text-white">free trial</strong>. Confirm our standard fits your goals before any financial commitment.
       </p>
       <p class="mt-6 border-l-2 border-accent pl-4 text-white/75 leading-relaxed">
-        <strong class="text-white">Compare membership terms:</strong> Basic has a 3-month term or a $100 signup fee. Core has no signup fee and no term limit. Ask us about Elite terms during your trial.
+        <strong class="text-white">Compare membership terms:</strong> Basic has a 3-month term or a $100 signup fee. Core has no signup fee and no term limit.
       </p>
     </div>
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         {plans.map((plan) => (
           <div class={`relative bg-surface border ${plan.highlighted ? 'border-accent' : 'border-white/10'} p-8 flex flex-col`}>
             {plan.highlighted && (
@@ -63,7 +63,7 @@ import { plans } from '../data/pricing';
             {!plan.highlighted && (
               <p class="text-xs tracking-[0.2em] uppercase text-white/65 mb-2">{plan.eyebrow}</p>
             )}
-            <h3 class="text-3xl font-semibold tracking-tight mb-4">{plan.name}</h3>
+            <h3 class={`text-3xl font-semibold tracking-tight mb-4 ${plan.highlighted ? 'md:mt-6' : ''}`}>{plan.name}</h3>
             <div class="mb-2">
               <span class="font-display text-4xl text-red-300">{plan.price}</span>
               <span class="text-white/55 text-sm">{plan.cadence}</span>

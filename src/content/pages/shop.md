@@ -1,6 +1,6 @@
 ---
 title: "Shop"
-description: "Shop karate gi, BJJ uniforms, belts, and training gear. Official Jitsu-Do store powered by Gymdesk. Elite members get 15% off."
+description: "Shop karate gi, BJJ uniforms, belts, and training gear. Official Jitsu-Do store powered by Gymdesk."
 ---
 JITSU-DO GEAR
 
@@ -32,10 +32,10 @@ Replacement belts and rank accessories for active students.
 
 Safety equipment for contact training — required for advanced classes.
 
-ELITE MEMBERS
+MEMBERS
 
-### 15% OFF ALL GEAR
+### SAVE ON YOUR GEAR
 
-Active Elite members receive a 15% discount on all store purchases. Your discount code is provided by the dojo.
+Active Jitsu-Do members get exclusive pricing on all store items. Sign in with your Gymdesk account to see member rates automatically applied at checkout.
 
-[Upgrade to Elite →](/join/) [SHOP NOW →](https://jitsu-do-karate.gymdesk.com/shop)
+[SHOP NOW →](https://jitsu-do-karate.gymdesk.com/shop)
