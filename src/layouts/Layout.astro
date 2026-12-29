@@ -38,7 +38,9 @@ const extraSchemas = structuredData
     ? structuredData
     : [structuredData]
   : [];
-const canonical = new URL(Astro.url.pathname, Astro.site ?? `https://${business.domain}`);
+const siteUrl = Astro.site ?? new URL(`https://${business.domain}`);
+const normalizedPath = Astro.url.pathname === '/' ? '/' : Astro.url.pathname.replace(/\/+$/, '');
+const canonical = new URL(normalizedPath, siteUrl);
 const socialImage = new URL(ogImage ?? '/images/hero-dojo.webp', canonical.origin).toString();
 
 const localBusinessSchema = {
@@ -105,6 +107,7 @@ const localBusinessSchema = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical.toString()} />

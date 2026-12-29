@@ -1,10 +1,15 @@
-document.addEventListener('DOMContentLoaded', () => {
+function initScrollReveal() {
   // Assign --stagger-index to direct .reveal children of .reveal-stagger parents
   document.querySelectorAll('.reveal-stagger').forEach((parent) => {
     parent.querySelectorAll(':scope > .reveal').forEach((child, index) => {
       child.style.setProperty('--stagger-index', index);
     });
   });
+
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.reveal').forEach((el) => el.classList.add('revealed'));
+    return;
+  }
 
   const observer = new IntersectionObserver(
     (entries) => {
@@ -15,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     },
-    { threshold: 0.12, rootMargin: '0px 0px -48px 0px' }
+    { threshold: 0.02, rootMargin: '0px 0px -16px 0px' }
   );
 
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
@@ -36,9 +41,15 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -32px 0px' }
+      { threshold: 0.05, rootMargin: '0px 0px -16px 0px' }
     );
 
     listObserver.observe(list);
   });
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initScrollReveal, { once: true });
+} else {
+  initScrollReveal();
+}

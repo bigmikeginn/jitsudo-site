@@ -2,7 +2,7 @@
 title: "Why Training Martial Arts as a Family Might Be the Best Decision You Make Together"
 date: "2026-12-28"
 excerpt: "Have you ever wondered how to bring your family closer while staying active and learning valuable life skills? Imagine finding a shared activity that combines fitness, discipline, and a lot of fun."
-featuredImage: "/images/blog/why-training-martial-arts-as-a-family-might-be-the-best-decision-you-make-togeth.png"
+featuredImage: "/images/blog/why-training-martial-arts-as-a-family-might-be-the-best-decision-you-make-togeth.webp"
 tags: ["martial arts", "karate", "BJJ", "family", "Newmarket"]
 draft: false
 ---

@@ -104,7 +104,7 @@ function isActive(href: string): boolean {
         <button
           type="button"
           id="menu-toggle"
-          class="lg:hidden text-white p-1"
+          class="lg:hidden text-white min-h-11 min-w-11 inline-flex items-center justify-center"
           aria-label="Toggle menu"
           aria-expanded="false"
           aria-controls="mobile-menu"
@@ -143,7 +143,7 @@ function isActive(href: string): boolean {
                   <a
                     href={child.href}
                     aria-current={isActive(child.href) ? 'page' : undefined}
-                    class={`block py-2 text-xs tracking-widest uppercase transition-colors ${isActive(child.href) ? 'text-white' : 'text-white/55 hover:text-white'}`}
+                    class={`block py-3 text-xs tracking-widest uppercase transition-colors ${isActive(child.href) ? 'text-white' : 'text-white/65 hover:text-white'}`}
                   >
                     {child.label}
                   </a>
