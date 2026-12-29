@@ -146,13 +146,13 @@ section img {
 .prose code { background: var(--color-surface-2); padding: 0.125rem 0.375rem; font-size: 0.875em; border-radius: 2px; }
 
 /* ─── Stagger list animation ──────────────────────────────────────────────── */
-.stagger-item {
+html.js .stagger-item {
   opacity: 0;
   transform: translateX(-16px);
   transition: opacity 0.42s ease, transform 0.42s ease;
 }
 
-.stagger-item.revealed {
+html.js .stagger-item.revealed {
   opacity: 1;
   transform: translateX(0);
 }
@@ -176,7 +176,7 @@ section img {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .stagger-item {
+  html.js .stagger-item {
     opacity: 1;
     transform: none;
     transition: none;
@@ -184,7 +184,7 @@ section img {
 }
 
 /* ─── Scroll-reveal animation ─────────────────────────────────────────────── */
-.reveal {
+html.js .reveal {
   opacity: 0;
   transform: translateY(28px);
   transition:
@@ -193,14 +193,14 @@ section img {
   transition-delay: calc(var(--stagger-index, 0) * 0.08s);
 }
 
-.revealed {
+html.js .reveal.revealed {
   opacity: 1;
   transform: translateY(0);
 }
 
 /* Respect user motion preferences — show content immediately */
 @media (prefers-reduced-motion: reduce) {
-  .reveal {
+  html.js .reveal {
     opacity: 1;
     transform: none;
     transition: none;

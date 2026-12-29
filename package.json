@@ -30,6 +30,8 @@
     "typescript": "^6.0.3"
   },
   "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2",
     "fast-uri": "^3.1.7",
     "sharp": "^0.35.3",
     "svgo": "^4.0.2"

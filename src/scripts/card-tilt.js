@@ -1,5 +1,5 @@
 // Fixed: removed markdown link artifacts ([rect.top](http://...) → rect.top etc.)
-document.addEventListener('DOMContentLoaded', () => {
+function initCardTilt() {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const cards = document.querySelectorAll('.tilt-card');
   const maxTilt = 8;
@@ -38,4 +38,10 @@ document.addEventListener('DOMContentLoaded', () => {
       card.style.transform = 'perspective(800px) rotateX(0deg) rotateY(0deg)';
     });
   });
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initCardTilt, { once: true });
+} else {
+  initCardTilt();
+}

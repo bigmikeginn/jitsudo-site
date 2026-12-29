@@ -15,7 +15,10 @@ interface Props {
 }
 
 const { eyebrow, heading, items, includeSchema = true } = Astro.props;
-const uid = Math.random().toString(36).slice(2, 8);
+const uid = heading
+  .toLowerCase()
+  .replace(/[^a-z0-9]+/g, '-')
+  .replace(/^-|-$/g, '') || 'section';
 
 const faqSchema = includeSchema && items.length > 0
   ? {
