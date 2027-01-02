@@ -17,7 +17,7 @@ const steps = [
   {
     num: '02',
     title: 'Choose Your Membership',
-    body: 'After your trial, choose the plan that fits your goals — Basic or Core. View pricing on the schedule page.',
+    body: 'After your trial, choose the plan that fits your goals — Basic, Core or Complete. View pricing on the schedule page.',
     cta: { label: 'See Pricing', href: '/schedule' },
   },
   {
@@ -38,7 +38,7 @@ const plans = pricingPlans.map((plan) => ({
 ---
 <Layout
   title="Join — Jitsu-Do Karate Newmarket"
-  description="Ready to start training at Jitsu-Do? Book a free trial, choose your membership, and register through Gymdesk. No contracts on Core."
+  description="Ready to start training at Jitsu-Do? Book a free trial, choose your membership, and register through Gymdesk. No contracts on Core or Complete."
 >
 
   <!-- Hero — no background image, clean animated bg -->
@@ -96,8 +96,8 @@ const plans = pricingPlans.map((plan) => ({
     <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <Badge label="Membership Tiers" class="mb-4 block" />
       <h2 class="text-4xl font-semibold tracking-tight mb-4">Pick Your Level</h2>
-      <p class="text-white/60 text-sm mb-10">All plans include Karate and BJJ. <a href="/schedule" class="text-accent hover:text-white transition-colors">Full pricing details →</a></p>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+      <p class="text-white/60 text-sm mb-10">Basic and Core cover one art — Karate or BJJ. Complete includes both. All prices +HST. <a href="/schedule" class="text-accent hover:text-white transition-colors">Full pricing details →</a></p>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
         {plans.map((plan) => (
           <div class={`border ${plan.highlight ? 'border-accent bg-accent/5' : 'border-white/10 bg-surface-2'} p-6`}>
             <p class={`text-xs tracking-[0.2em] uppercase mb-2 ${plan.highlight ? 'text-accent' : 'text-white/55'}`}>{plan.eyebrow}</p>
